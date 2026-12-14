@@ -289,7 +289,8 @@ details.calc-basis[open] summary::after { content: " ▴"; }
   margin-bottom: 18px;
 }
 .verdict.warn { border-color: var(--gold); background: linear-gradient(160deg, var(--gold-soft), var(--card)); }
-.verdict.bad { border-color: var(--line); background: var(--bg-soft); }
+.verdict.bad { border-color: color-mix(in srgb, var(--warn) 45%, var(--line)); background: linear-gradient(160deg, var(--warn-soft), var(--card)); }
+.verdict.bad .verdict-tag { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 30%, var(--line)); }
 .verdict-tag {
   display: inline-block;
   font-size: .72rem; font-weight: 800;
