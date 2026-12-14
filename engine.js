@@ -370,8 +370,8 @@
     /* ② 소득 합계 2,000만원 */
     push('income', '모든 소득 합계 연 2,000만원 이하', incomeTotal <= RULES.dep.incomeCap,
       incomeTotal <= RULES.dep.incomeCap
-        ? fmtMan(incomeTotal) + ' — 요건 충족'
-        : fmtMan(incomeTotal) + ' — ' + fmtMan(incomeTotal - RULES.dep.incomeCap) + ' 초과');
+        ? '소득 합계 ' + fmtMan(incomeTotal) + ' — 요건 충족'
+        : '소득 합계 ' + fmtMan(incomeTotal) + ' — 기준보다 ' + fmtMan(incomeTotal - RULES.dep.incomeCap) + ' 초과');
 
     /* ③ 사업소득 요건 */
     var biz = businessRule(input.bizIncome, bool(input.hasBusinessReg), bool(input.hasRentalIncome), bool(input.disabled), '');
