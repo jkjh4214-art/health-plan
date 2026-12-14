@@ -8,4 +8,17 @@ iframe{border:0;display:block;width:390px;height:900px}</style></head>
 <body>
 <figure><figcaption>건보플랜 — 390px · 판정·보험료(탈락 예시)</figcaption>
 <iframe src="/health-plan/?bz=3000&amp;pp=30000&amp;v=20261214c#sec-result" title="390px 결과"></iframe></figure>
+<script>
+(function () {
+  var f = document.querySelector('iframe');
+  f.addEventListener('load', function () {
+    setTimeout(function () {
+      try {
+        var w = f.contentWindow, el = w.document.getElementById('sec-result');
+        if (el) w.scrollTo(0, el.getBoundingClientRect().top + w.pageYOffset - 6);
+      } catch (e) {}
+    }, 400);
+  });
+})();
+</script>
 </body></html>
