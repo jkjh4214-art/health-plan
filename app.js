@@ -544,6 +544,9 @@
     ctx.fillStyle = '#6b7482';
     ctx.font = '500 20px ' + F;
     ctx.fillText('실제 자격·고지액은 국민건강보험공단(1577-1000)에서 확인하세요.', 64, 1176);
+    ctx.fillStyle = '#9aa3ad';
+    ctx.font = '500 19px ' + F;
+    ctx.fillText('jkjh4214-art.github.io/health-plan', 64, 1212);
   }
 
   /* ── 공유 동작 ────────────────────────────────────────── */
@@ -581,8 +584,52 @@
     });
   }
 
-  function bindShare() {
-    var copyBtn = $('btn-copy');
+  function cardFileName() {
+    var tag = lastResult && lastResult.dependent.eligible ? '피부양자유지' : '지역가입자';
+    return '건보플랜-결과-' + tag + '.png';
+  }
+
+  function canShareFiles() {
+    try {
+      if (!navigator || !navigator.canShare || typeof File !== 'function') return false;
+      var probe = new File([new Blob([new Uint8Array(1)])], 'x.png', { type: 'image/png' });
+      return !!navigator.canShare({ files: [probe] });
+    } catch (e) { return false; }
+  }
+
+  function saveCard(done) {
+    var cv = $('card-canvas');
+    if (!cv) return;
+    var name = cardFileName();
+    var fail = function () { flash('이미지 저장이 막혔습니다. 화면을 캡처해 주세요.'); };
+    if (cv.toBlob) {
+      cv.toBlob(function (blob) {
+        if (!blob) { fail(); return; }
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        if (done) done(name);
+      }, 'image/png');
+      return;
+    }
+    try {
+      var data = cv.toDataURL('image/png');
+      var a2 = document.createElement('a');
+      a2.href = data;
+      a2.download = name;
+      document.body.appendChild(a2);
+      a2.click();
+      document.body.removeChild(a2);
+      if (done) done(name);
+    } catch (e) { fail(); }
+  }
+
+  function bindShare() {    var copyBtn = $('btn-copy');
     if (copyBtn) copyBtn.addEventListener('click', function () {
       if (!lastResult) return;
       copyText(E.summaryText(lastResult, { url: shareUrl() }))
@@ -592,21 +639,30 @@
 
     var pngBtn = $('btn-png');
     if (pngBtn) pngBtn.addEventListener('click', function () {
-      var cv = $('card-canvas');
-      if (!cv) return;
-      try {
-        var url = cv.toDataURL('image/png');
-        var a = document.createElement('a');
-        a.href = url;
-        a.download = '건보플랜-결과-' + (lastResult && lastResult.dependent.eligible ? '피부양자유지' : '지역가입자') + '.png';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        flash('결과 카드를 저장했습니다.');
-      } catch (e) {
-        flash('이미지 저장이 막혔습니다. 화면을 캡처해 주세요.');
-      }
+      saveCard(function (name) { flash('결과 이미지를 저장했습니다. (' + name + ')'); });
     });
+
+    var shareBtn = $('btn-share');
+    if (shareBtn) {
+      if (canShareFiles()) shareBtn.hidden = false;
+      shareBtn.addEventListener('click', function () {
+        var cv = $('card-canvas');
+        if (!cv || !cv.toBlob) return;
+        cv.toBlob(function (blob) {
+          if (!blob) return;
+          var file = new File([blob], cardFileName(), { type: 'image/png' });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            navigator.share({
+              files: [file],
+              title: '건보플랜 — 피부양자·지역가입자 보험료',
+              text: lastResult ? E.summaryText(lastResult, { url: shareUrl() }) : '건보플랜'
+            }).catch(function () {});
+          } else {
+            saveCard(function (name) { flash('공유가 안 되는 브라우저라 이미지로 저장했습니다. (' + name + ')'); });
+          }
+        }, 'image/png');
+      });
+    }
 
     var linkBtn = $('btn-link');
     if (linkBtn) linkBtn.addEventListener('click', function () {
