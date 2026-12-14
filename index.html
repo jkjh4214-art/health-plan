@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>건강보험 피부양자 탈락 계산기 2026 — 지역가입자 보험료·임의계속가입 비교 | 건보플랜</title>
+<meta name="description" content="2026년 기준 건강보험 피부양자 자격(소득 연 2,000만원·재산세 과세표준 5.4억원)을 항목별로 판정하고, 탈락하면 지역가입자 보험료가 월 얼마인지 계산합니다. 보험료율 7.19%, 재산 점수당 211.5원, 최저보험료 20,160원, 장기요양 13.14%. 퇴직자는 임의계속가입(최대 36개월)과 비교. 회원가입 없이 브라우저에서만 계산합니다.">
+<meta name="keywords" content="피부양자 탈락, 건강보험 피부양자 조건, 피부양자 소득 2000만원, 피부양자 재산 5.4억, 지역가입자 보험료 계산기, 건강보험료 계산기 2026, 임의계속가입, 퇴직 후 건강보험, 피부양자 자격, 건보료 7.19%, 장기요양보험료, 재산 60등급 부과점수, 피부양자 사업소득 500만원, 건보플랜">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="tldR3Ye_xc5_NdtmMdgGuYQ8KIDD53MluiDKv1t4-3Y">
+<meta name="naver-site-verification" content="cfa4a30b9a286ac59415d08c323de349792c9cec">
+<meta name="author" content="HealthPlan">
+<meta name="theme-color" content="#14607a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f131a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://jkjh4214-art.github.io/health-plan/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=20261214a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="건보플랜 HealthPlan">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부모님 건강보험 피부양자, 올해도 유지될까? — 건보플랜">
+<meta property="og:description" content="소득 2,000만원·재산 과표 5.4억원 기준으로 피부양자 자격을 판정하고, 탈락하면 지역가입자 보험료가 월 얼마인지 2026년 요율로 계산합니다. 퇴직자는 임의계속가입과 비교.">
+<meta property="og:url" content="https://jkjh4214-art.github.io/health-plan/">
+<meta property="og:image" content="https://jkjh4214-art.github.io/health-plan/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="건보플랜 — 건강보험 피부양자 탈락·지역가입자 보험료 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="건강보험 피부양자 탈락 계산기 — 건보플랜">
+<meta name="twitter:description" content="피부양자 자격 판정부터 지역가입자 보험료, 임의계속가입 비교까지 2026년 기준으로.">
+<meta name="twitter:image" content="https://jkjh4214-art.github.io/health-plan/og-cover.png">
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ELPQWRYY4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3ELPQWRYY4');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "건보플랜 — 건강보험 피부양자 탈락·지역가입자 보험료 계산기",
+  "alternateName": "HealthPlan Korea dependents and regional health insurance premium calculator",
+  "url": "https://jkjh4214-art.github.io/health-plan/",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Insurance calculator",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "2026년 국민건강보험법 시행규칙 별표 1·1의2 기준으로 피부양자 자격(부양·소득·재산 요건)을 항목별로 판정하고, 탈락하면 지역가입자 월 보험료(소득월액 7.19% + 재산 부과점수 × 211.5원 + 장기요양 13.14%)를 계산하며, 퇴직자는 임의계속가입(최대 36개월)과 비교하는 무료 웹 도구.",
+  "featureList": [
+    "피부양자 부양·소득·재산 요건 항목별 판정",
+    "소득 2,000만원·사업소득 500만원·주택임대소득 기준 반영",
+    "재산세 과세표준 5.4억원·9억원 구간별 판정",
+    "기혼자 부부 소득요건 각자 판정",
+    "지역가입자 소득분·재산분 보험료와 장기요양보험료 계산",
+    "재산 60등급 부과점수표와 전월세 평가",
+    "최저보험료 20,160원·상한 4,591,740원 적용",
+    "퇴직자 임의계속가입(50% 경감) 보험료 비교",
+    "공시가격으로 재산세 과세표준 추정",
+    "결과 요약 복사·이미지 카드 저장·조건 링크"
+  ],
+  "publisher": { "@type": "Organization", "name": "HealthPlan" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "건강보험 피부양자 소득 기준은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "이자·배당·사업·근로·연금·기타소득을 모두 합쳐 연 2,000만원 이하여야 합니다. 여기에 사업소득 요건이 따로 붙습니다. 사업자등록이 있으면 사업소득이 0원이어야 하고, 사업자등록이 없거나 장애인·국가유공자·보훈보상대상 상이자이면 사업소득 연 500만원까지는 없는 것으로 봅니다. 주택임대소득이 있으면 사업자등록 여부와 관계없이 탈락합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "피부양자 재산 기준 5.4억원은 집값인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "시세나 공시가격이 아니라 재산세 과세표준의 합입니다. 재산세 고지서나 위택스에서 확인할 수 있습니다. 토지·건축물은 시가표준액의 70%, 주택은 60%, 1세대 1주택은 공시가격에 따라 43~45%를 곱한 금액이 과세표준입니다. 5.4억원을 넘고 9억원 이하이면 연 소득 1,000만원 이하일 때만 피부양자가 되고, 9억원을 넘으면 소득과 관계없이 탈락합니다. 형제·자매는 1.8억원 이하입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "부모님이 국민연금을 받으면 피부양자에서 빠지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연금을 포함한 소득 합계가 연 2,000만원 이하면 소득요건은 통과합니다. 다만 재산세 과세표준이 5억 4,000만원을 넘고 9억원 이하이면 그때는 소득 1,000만원 이하 기준이 적용되므로 국민연금 1,200만원만으로도 탈락할 수 있습니다. 같은 연금이라도 재산 과표가 5.4억원 이하이면 유지됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "부부 중 한 명만 소득이 넘으면 둘 다 탈락하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "부모님이나 결혼한 자녀를 피부양자로 등록할 때는 부부 모두 소득요건을 충족해야 하므로, 한 사람이 넘으면 다른 사람도 함께 자격을 잃습니다. 아버지 국민연금이 2,000만원을 넘으면 소득이 없는 어머니도 함께 탈락합니다. 재산요건은 부부 합산이 아니라 각자 본인 명의 재산으로 봅니다. 다만 배우자를 등록하는 경우 등록 대상자가 곧 직장가입자 본인이어서, 배우자의 연봉은 부부 소득요건에 영향을 주지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "사업자등록만 있고 소득이 없으면 피부양자가 될 수 없나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "사업자등록이 있고 사업소득이 0원이면 소득요건을 충족합니다. 문제는 사업소득이 조금이라도 잡힐 때입니다. 사업자등록이 있으면 연 500만원 이하 예외를 받지 못하고 사업소득이 0원이어야 하므로, 100만원만 있어도 탈락합니다. 프리랜서로 사업소득이 연 500만원을 넘어도 소득 합계가 2,000만원에 못 미치더라도 탈락합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "피부양자에서 탈락하면 언제부터 보험료를 내나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "자격을 잃은 날의 다음 날부터 지역가입자가 되고, 보험료는 자격을 취득한 날이 속한 달의 다음 달부터 부과됩니다. 공단이 소득·재산 자료로 요건 미충족을 확인한 날의 다음 날 자격이 상실되므로, 실제 탈락 통보는 매년 11월에 몰립니다. 11월에 전년도 소득과 그해 6월 1일 기준 재산 자료가 새로 반영되기 때문입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "지역가입자 보험료는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년에는 건강보험료 = 소득월액(연 소득 ÷ 12) × 7.19% + 재산보험료부과점수 × 211.5원입니다. 근로소득과 연금소득은 50%만, 사업·이자·배당·기타소득은 100% 반영하고 이자·배당 합계가 1,000만원 이하면 제외합니다. 재산은 재산세 과세표준과 전월세 평가액을 더해 1억원을 공제한 뒤 60등급 점수표로 환산합니다. 월 보험료는 20,160원에서 4,591,740원 사이이고, 장기요양보험료는 건강보험료의 13.14%입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "소득이 없어도 지역가입자 보험료를 내나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "냅니다. 소득월액이 28만원 이하이면 소득분에 최저보험료 20,160원이 붙고, 재산이 있으면 재산분이 더해집니다. 2026년에는 재산 기본공제가 1억원이라 재산 과세표준과 전월세 평가액을 합해 1억원을 넘지 않으면 재산분이 0원입니다. 소득도 재산도 없으면 건강보험료 20,160원과 장기요양보험료 2,640원, 합계 22,800원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "퇴직 후 지역가입자와 임의계속가입 중 어느 쪽이 유리한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "임의계속가입은 퇴직 전 18개월 중 직장가입자 기간이 통산 1년 이상인 사람이 신청할 수 있고, 최근 12개월 평균 보수월액으로 계산한 보수월액보험료의 50%만 내므로 보통 재직 중 본인 부담분(3.595%)과 같은 수준입니다. 최대 36개월 유지되고, 그동안 가족을 피부양자로 등재할 수도 있습니다. 지역보험료가 이보다 적으면 임의계속가입을 신청할 이유가 없으니 두 금액을 비교해 결정하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "임의계속가입 신청 기한은 퇴직 후 2개월인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "정확히는 지역가입자가 된 뒤 처음 고지받은 지역보험료의 납부기한에서 2개월이 지나기 전까지입니다. 퇴직 후 2개월이 아닙니다. 그래서 첫 지역보험료 고지서를 받고 금액을 확인한 뒤 임의계속가입과 비교해 신청할 수 있습니다. 신청 후 최초 보험료를 납부기한부터 2개월 안에 내지 않으면 자격이 소급 상실됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "자동차가 있으면 지역가입자 보험료가 더 나오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2024년 2월분부터 자동차에 대한 건강보험료 부과가 폐지됐습니다. 지금은 자동차 보유 대수와 배기량이 보험료에 영향을 주지 않습니다. 재산은 토지·건축물·주택·선박·항공기와 전월세만 봅니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "전월세에 살면 재산이 없는 건가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "보험료를 매길 때는 임차 주택의 보증금과 월세를 (보증금 + 월세 × 40) × 30%로 평가해 재산에 넣습니다. 예를 들어 보증금 1억원에 월세 50만원이면 3,600만원으로 평가됩니다. 다만 주택·건물을 소유한 경우에는 이 전월세 평가를 하지 않습니다. 계약을 갱신하며 보증금·월세가 10% 넘게 오른 경우 그 차액을 빼는 특례도 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과와 실제 고지서 금액이 다른 이유는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 세대 소득과 재산 과세표준, 전월세 평가만 반영합니다. 실제 고지액은 주택담보대출·전세자금대출 공제, 농어촌 22% 경감, 65세 이상 노인세대 경감, 장애인·국가유공자 경감, 한시적 감액, 소득 자료 반영 시점(1~10월 전전년도, 11~12월 전년도)에 따라 달라집니다. 자격 판정과 대략의 부담 규모를 보는 데 쓰고, 확정 금액은 국민건강보험공단(1577-1000)이나 The건강보험 앱에서 확인하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand"><span class="dot" aria-hidden="true">건</span> 건보플랜 <span class="brand-en">HealthPlan</span></div>
+    <h1>부모님 건강보험,<br class="nobr"> 피부양자로 남을 수 있을까?</h1>
+    <p class="lead">2026년 기준 피부양자는 <strong>소득 연 2,000만원</strong>·<strong>재산세 과세표준 5.4억원</strong>이 기준입니다. 요건을 항목별로 판정하고, 탈락하면 <strong>지역가입자 보험료가 월 얼마</strong>인지, 퇴직자라면 <strong>임의계속가입</strong>과 어느 쪽이 싼지까지 계산합니다.</p>
+    <ul class="hero-facts">
+      <li><b>2,000만</b><span>소득 합계 기준</span></li>
+      <li><b>5.4억</b><span>재산 과세표준</span></li>
+      <li><b>20,160원</b><span>지역 최저보험료</span></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- 1. 입력 -->
+    <section class="panel" id="sec-input">
+      <div class="panel-head">
+        <span class="step">1</span>
+        <h2>피부양자가 되려는 사람의 조건</h2>
+        <span class="asof">2026년 기준</span>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="relation">직장가입자와의 관계</label>
+        <select id="relation">
+          <option value="parent" selected>직계존속 (부모·조부모, 배우자 부모 포함)</option>
+          <option value="spouse">배우자</option>
+          <option value="child">직계비속 (자녀·손자녀)</option>
+          <option value="childSpouse">직계비속의 배우자 (며느리·사위)</option>
+          <option value="sibling">형제·자매</option>
+        </select>
+        <p class="hint">형제·자매는 <b>만 30세 미만·만 65세 이상·장애인·국가유공·보훈보상 상이자</b>이면서 <b>미혼</b>이어야 합니다.</p>
+      </div>
+
+      <div class="sub-block hidden" id="sibling-block">
+        <div class="field two">
+          <div>
+            <label class="field-label" for="sibling-status">형제·자매 요건</label>
+            <select id="sibling-status">
+              <option value="over65" selected>만 65세 이상</option>
+              <option value="under30">만 30세 미만</option>
+              <option value="disabled">장애인·국가유공·보훈보상 상이자</option>
+              <option value="none">해당 없음</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="sibling-unmarried">혼인 상태</label>
+            <select id="sibling-unmarried">
+              <option value="1" selected>미혼</option>
+              <option value="0">기혼(이혼·사별 포함 아님)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="field" style="margin-top:18px">
+        <label class="field-label">본인 소득 (연간, 만원)</label>
+        <div class="field two">
+          <div>
+            <label class="field-label" for="biz">사업소득 (소득금액)</label>
+            <input id="biz" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="work">근로소득 (총급여)</label>
+            <input id="work" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="field two" style="margin-top:12px">
+          <div>
+            <label class="field-label" for="pension">연금소득 (국민연금 등)</label>
+            <input id="pension" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="fin">이자·배당소득</label>
+            <input id="fin" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px">
+          <label class="field-label" for="other">기타소득</label>
+          <input id="other" type="text" inputmode="numeric" autocomplete="off" value="0">
+        </div>
+        <p class="hint">매출이 아니라 <b>필요경비를 뺀 소득금액</b>입니다. 근로소득은 총급여, 국민연금은 그해 받은 연금 전액을 넣습니다. 2026년 11월부터는 <b>2025년 소득</b>이 반영되고, 1~10월은 2024년 소득이 기준입니다.</p>
+      </div>
+
+      <div class="toggles">
+        <label class="toggle">
+          <input id="has-reg" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>사업자등록이 있다</b>
+            <small>있으면 사업소득이 0원이어야 합니다 (500만원 예외 없음)</small>
+          </span>
+        </label>
+        <label class="toggle">
+          <input id="has-rental" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>주택임대소득이 있다</b>
+            <small>사업자등록 여부와 관계없이 피부양자에서 제외됩니다</small>
+          </span>
+        </label>
+        <label class="toggle">
+          <input id="disabled" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>장애인·국가유공자·보훈보상대상 상이자</b>
+            <small>사업자등록이 있어도 사업소득 연 500만원까지 인정</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="toggles" style="margin-top:14px">
+        <label class="toggle">
+          <input id="married" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>기혼자입니다 (배우자 있음)</b>
+            <small>부모·자녀를 등록할 때는 배우자도 소득요건을 충족해야 합니다</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="sub-block hidden" id="spouse-fields">
+        <label class="field-label">배우자 소득 (연간, 만원)</label>
+        <div class="field two">
+          <div>
+            <label class="field-label" for="spouse-biz">사업소득</label>
+            <input id="spouse-biz" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="spouse-work">근로소득</label>
+            <input id="spouse-work" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="field two" style="margin-top:12px">
+          <div>
+            <label class="field-label" for="spouse-pension">연금소득</label>
+            <input id="spouse-pension" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="spouse-fin">이자·배당소득</label>
+            <input id="spouse-fin" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px">
+          <label class="field-label" for="spouse-other">기타소득</label>
+          <input id="spouse-other" type="text" inputmode="numeric" autocomplete="off" value="0">
+        </div>
+        <div class="toggles">
+          <label class="toggle">
+            <input id="spouse-reg" type="checkbox">
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text"><b>배우자에게도 사업자등록이 있다</b><small>사업소득 요건도 함께 봅니다</small></span>
+          </label>
+          <label class="toggle">
+            <input id="spouse-rental" type="checkbox">
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text"><b>배우자에게 주택임대소득이 있다</b><small>있으면 부부 요건 미충족</small></span>
+          </label>
+        </div>
+        <p class="hint" id="spouse-note">배우자를 피부양자로 등록하는 경우에는 부부 소득요건이 충족된 것으로 봅니다(등록 대상자가 곧 직장가입자).</p>
+      </div>
+
+      <div class="field" style="margin-top:18px">
+        <label class="field-label" for="property">본인 명의 재산세 과세표준 합계 (만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="property" type="text" inputmode="numeric" autocomplete="off" value="0" aria-describedby="property-unit">
+            <span id="property-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="재산 과세표준 빠른 선택">
+            <button type="button" data-prop="0">없음</button>
+            <button type="button" data-prop="20000">2억</button>
+            <button type="button" data-prop="54000">5.4억</button>
+            <button type="button" data-prop="90000">9억</button>
+          </div>
+        </div>
+        <p class="hint">시세·공시가격이 아니라 <b>재산세 고지서의 과세표준</b>입니다. 본인 명의 재산만 봅니다(배우자 재산 합산 없음, 공동명의는 지분만).</p>
+
+        <div class="helper">
+          <span class="helper-title">공시가격밖에 모른다면 — 과세표준 추정</span>
+          <div class="field two">
+            <div>
+              <label class="field-label" for="market-type">재산 종류</label>
+              <select id="market-type">
+                <option value="one" selected>1세대 1주택</option>
+                <option value="house">주택 (다주택·법인)</option>
+                <option value="land">토지·건축물·상가</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="market-price">공시가격·시가표준액 (만원)</label>
+              <input id="market-price" type="text" inputmode="numeric" autocomplete="off" value="0">
+            </div>
+          </div>
+          <div class="apply-row">
+            <span>추정 과세표준 <span class="apply-val" id="market-out">0원</span></span>
+            <button type="button" class="btn small" id="market-apply">이 값 넣기</button>
+          </div>
+          <p class="hint">2026년 공정시장가액비율 — 1세대 1주택 3억 이하 43%·3억 초과 6억 이하 44%·6억 초과 45%, 그 외 주택 60%, 토지·건축물 70%. 과세표준상한제(전년 대비 5%)로 실제 과표가 더 낮을 수 있으니 고지서 값을 우선하세요.</p>
+        </div>
+      </div>
+
+      <div class="field two">
+        <div>
+          <label class="field-label" for="deposit">전월세 보증금 (만원, 무주택일 때)</label>
+          <input id="deposit" type="text" inputmode="numeric" autocomplete="off" value="0">
+        </div>
+        <div>
+          <label class="field-label" for="mrent">월세 (만원)</label>
+          <input id="mrent" type="text" inputmode="numeric" autocomplete="off" value="0">
+        </div>
+      </div>
+      <p class="hint">주택·건물이 없으면 <b>(보증금 + 월세 × 40) × 30%</b>로 평가해 재산에 더합니다. 보증금 1억·월세 50만원이면 3,600만원.</p>
+
+      <details class="calc-basis" id="extra-block">
+        <summary>같은 세대원의 소득·재산도 더할까요? (지역가입자 보험료용)</summary>
+        <p class="hint" style="margin-top:10px">지역가입자 보험료는 <b>세대 단위</b>로 매깁니다. 배우자·자녀 등 같은 세대원의 소득·재산을 위 입력값에 더해 계산할 수 있습니다. 위에 이미 넣은 본인 소득·재산은 다시 넣지 마세요.</p>
+        <div class="field two" style="margin-top:12px">
+          <div>
+            <label class="field-label" for="extra-biz">세대원 사업·기타소득 (만원)</label>
+            <input id="extra-biz" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="extra-wp">세대원 근로·연금소득 (만원)</label>
+            <input id="extra-wp" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="field two" style="margin-top:12px">
+          <div>
+            <label class="field-label" for="extra-fin">세대원 이자·배당 (만원)</label>
+            <input id="extra-fin" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div>
+            <label class="field-label" for="extra-property">세대원 재산 과세표준 (만원)</label>
+            <input id="extra-property" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+      </details>
+
+      <div class="toggles" style="margin-top:16px">
+        <label class="toggle">
+          <input id="retired" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>직장에서 퇴직한 사람입니다 (임의계속가입 비교)</b>
+            <small>퇴직 전 보험료 수준으로 최대 36개월 유지하는 제도와 비교합니다</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="sub-block hidden" id="retire-fields">
+        <div class="field two">
+          <div>
+            <label class="field-label" for="avg-pay">최근 12개월 평균 보수월액 (만원)</label>
+            <input id="avg-pay" type="text" inputmode="numeric" autocomplete="off" value="300">
+          </div>
+          <div>
+            <label class="field-label" for="retire-months">퇴직 후 지난 개월</label>
+            <input id="retire-months" type="text" inputmode="numeric" autocomplete="off" value="1">
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px">
+          <label class="field-label" for="extra-income">퇴직 후 보수 외 소득 (연간, 만원)</label>
+          <input id="extra-income" type="text" inputmode="numeric" autocomplete="off" value="0">
+        </div>
+        <div class="toggles">
+          <label class="toggle">
+            <input id="history-ok" type="checkbox" checked>
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text">
+              <b>퇴직 전 18개월 중 직장가입자 기간이 통산 1년 이상</b>
+              <small>임의계속가입 대상 요건입니다</small>
+            </span>
+          </label>
+          <label class="toggle">
+            <input id="window-ok" type="checkbox" checked>
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text">
+              <b>아직 신청 기한이 지나지 않았다</b>
+              <small>첫 지역보험료 납부기한부터 2개월 이내 (보통 퇴직 3~4개월)</small>
+            </span>
+          </label>
+        </div>
+        <p class="hint">임의계속가입 보험료 = 최근 12개월 평균 보수월액 × 7.19% × <b>50% 경감</b> + 보수 외 소득 월액 보험료(연 2,000만원 초과분). 장기요양보험료는 따로 붙습니다.</p>
+      </div>
+    </section>
+
+    <!-- 2. 결과 -->
+    <section class="panel result" id="sec-result">
+      <div class="panel-head">
+        <span class="step">2</span>
+        <h2>판정과 보험료</h2>
+        <span class="asof" id="result-asof">2026년 요율 적용</span>
+      </div>
+
+      <div class="verdict" id="verdict">
+        <span class="verdict-tag" id="verdict-tag">판정</span>
+        <h3 id="verdict-title">피부양자 자격을 확인합니다</h3>
+        <p id="verdict-sub">조건을 입력하면 바로 판정합니다.</p>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi main">
+          <span class="kpi-label">피부양자 자격</span>
+          <span class="kpi-value" id="kpi-dep">유지 가능</span>
+          <span class="kpi-foot" id="kpi-dep-foot">보험료 0원</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">월 건강보험료</span>
+          <span class="kpi-value" id="kpi-health">0원</span>
+          <span class="kpi-foot" id="kpi-health-foot">소득분 + 재산분</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">월 장기요양보험료</span>
+          <span class="kpi-value" id="kpi-ltc">0원</span>
+          <span class="kpi-foot" id="kpi-ltc-foot">건강보험료 × 13.14%</span>
+        </div>
+        <div class="kpi gain">
+          <span class="kpi-label">월 합계</span>
+          <span class="kpi-value" id="kpi-total">0원</span>
+          <span class="kpi-foot" id="kpi-total-foot">연 0원</span>
+        </div>
+      </div>
+
+      <div class="split-head">
+        <h3>요건 판정</h3>
+        <span class="tag" id="check-summary">0/0 충족</span>
+      </div>
+      <ul class="checks" id="checks"></ul>
+
+      <div class="split-head" style="margin-top:24px">
+        <h3>지역가입자로 바뀌면 — 월 보험료 내역</h3>
+        <span class="tag">세대 단위</span>
+      </div>
+      <div class="table-scroll">
+        <table class="stmt">
+          <tbody id="stmt-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note" id="stmt-note">2026년 건강보험료율 7.19%, 재산보험료부과점수당 211.5원. 각 보험료는 10원 미만을 버립니다.</p>
+
+      <div class="bars" id="bars"></div>
+
+      <div class="callout hidden" id="retire-box"></div>
+      <ul class="notes" id="notes"></ul>
+    </section>
+
+    <!-- 3. 공유 -->
+    <section class="panel" id="sec-share">
+      <div class="panel-head">
+        <span class="step">3</span>
+        <h2>저장·공유</h2>
+      </div>
+      <div class="share-btns">
+        <button type="button" class="btn primary" id="btn-copy">결과 요약 복사</button>
+        <button type="button" class="btn" id="btn-png">결과 카드 PNG 저장</button>
+        <button type="button" class="btn" id="btn-link">조건 링크 복사</button>
+      </div>
+      <p class="hint" id="share-msg">이미지는 휴대폰 갤러리·PC 다운로드 폴더에 저장됩니다. 공유 링크에는 조건 숫자만 담기고 이름·주민등록번호는 담기지 않습니다.</p>
+      <div class="share-preview">
+        <canvas id="card-canvas" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
+      </div>
+      <textarea id="summary-out" class="summary-out" readonly aria-label="결과 요약문"></textarea>
+    </section>
+
+    <!-- 4. 탈락하면 -->
+    <section class="panel" id="sec-when">
+      <div class="panel-head">
+        <h2>탈락하면 언제, 어떻게 되나</h2>
+      </div>
+      <div class="change-grid">
+        <div class="change">
+          <span class="ch-tag">시점</span>
+          <b>11월에 몰리는 이유</b>
+          <p>소득은 1~10월에 전전년도, 11~12월에 전년도 자료를 씁니다. 재산은 그해 6월 1일 기준 자료를 11월부터 다음해 10월까지 반영합니다. 그래서 11월에 자격 정리가 집중됩니다.</p>
+        </div>
+        <div class="change">
+          <span class="ch-tag">부과</span>
+          <b>자격 상실 다음 날부터</b>
+          <p>요건을 못 채운다고 공단이 확인한 날의 다음 날 피부양자 자격이 상실되고, 지역가입자 보험료는 자격을 취득한 날이 속한 달의 다음 달부터 부과됩니다.</p>
+        </div>
+        <div class="change">
+          <span class="ch-tag">대응</span>
+          <b>세 가지 선택</b>
+          <p>① 소득·재산 요건을 다시 확인하고 공단에 자료 정정을 신청 ② 가족 중 다른 직장가입자의 피부양자로 등재 ③ 퇴직자라면 임의계속가입 신청(최대 36개월).</p>
+        </div>
+      </div>
+      <p class="hint">이의가 있으면 국민건강보험공단(1577-1000)에 소득·재산 조정 신청을 할 수 있습니다. 재산세 과세표준이 잘못 반영됐거나, 소득이 실제보다 높게 잡힌 경우가 있습니다.</p>
+    </section>
+
+    <!-- 5. 2026 기준 -->
+    <section class="panel" id="sec-rates">
+      <div class="panel-head">
+        <h2>2026년에 적용되는 숫자</h2>
+        <span class="asof">공식 고시 대조</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>항목</th><th class="num">2026년</th><th>근거</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>건강보험료율</td><td class="num">7.19%</td><td>시행령 제44조 (2025년 7.09% → +0.1%p)</td></tr>
+            <tr><td>재산 점수당 금액</td><td class="num">211.5원</td><td>시행령 제44조 제2항</td></tr>
+            <tr><td>지역가입자 월 상한 / 하한</td><td class="num">4,591,740 / 20,160원</td><td>복지부 고시 제2025-222호</td></tr>
+            <tr><td>재산 기본공제</td><td class="num">1억원</td><td>시행령 별표 4</td></tr>
+            <tr><td>장기요양보험료율</td><td class="num">0.9448%</td><td>노인장기요양보험법 시행령 제4조</td></tr>
+            <tr><td>장기요양 / 건강보험료 비율</td><td class="num">13.14%</td><td>2026년 11월분부터 반올림 적용</td></tr>
+            <tr><td>피부양자 소득 합계</td><td class="num">2,000만원 이하</td><td>시행규칙 별표 1의2</td></tr>
+            <tr><td>사업소득 (예외 적용 시)</td><td class="num">500만원 이하</td><td>시행규칙 별표 1의2</td></tr>
+            <tr><td>재산세 과세표준</td><td class="num">5.4억 / 9억원</td><td>시행규칙 별표 1의2</td></tr>
+            <tr><td>임의계속가입</td><td class="num">최대 36개월</td><td>법 제110조, 경감고시 제9조</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">2026년 12월 14일 국민건강보험공단 안내, 국가법령정보센터 조문·별표, 보건복지부 고시 원문으로 확인했습니다. 2027년 보험료율은 7.19%로 동일하게 결정됐지만 상·하한과 장기요양보험료율은 따로 정해집니다.</p>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="panel faq" id="sec-faq">
+      <div class="panel-head">
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <details>
+        <summary>피부양자 소득 기준은 얼마인가요?</summary>
+        <p>이자·배당·사업·근로·연금·기타소득을 모두 합쳐 <b>연 2,000만원 이하</b>여야 합니다. 여기에 사업소득 요건이 따로 붙습니다. 사업자등록이 있으면 사업소득이 <b>0원</b>이어야 하고, 사업자등록이 없거나 장애인·국가유공자·보훈보상대상 상이자이면 사업소득 <b>연 500만원</b>까지는 없는 것으로 봅니다. <b>주택임대소득</b>이 있으면 사업자등록 여부와 관계없이 탈락합니다.</p>
+      </details>
+      <details>
+        <summary>재산 기준 5.4억원은 집값인가요?</summary>
+        <p>시세나 공시가격이 아니라 <b>재산세 과세표준의 합</b>입니다. 토지·건축물은 시가표준액의 70%, 주택은 60%, 1세대 1주택은 공시가격에 따라 43~45%를 곱한 금액입니다. 5.4억원을 넘고 9억원 이하이면 <b>연 소득 1,000만원 이하</b>일 때만 피부양자가 되고, 9억원을 넘으면 소득과 관계없이 탈락합니다. 형제·자매는 1.8억원 이하입니다.</p>
+      </details>
+      <details>
+        <summary>부모님이 국민연금을 받으면 빠지나요?</summary>
+        <p>연금을 포함한 소득 합계가 연 2,000만원 이하면 소득요건은 통과합니다. 다만 재산 과세표준이 5억 4,000만원을 넘고 9억원 이하이면 <b>소득 1,000만원 이하</b> 기준이 적용되므로, 국민연금 1,200만원만으로도 탈락할 수 있습니다. 같은 연금이라도 재산 과표가 5.4억원 이하이면 유지됩니다.</p>
+      </details>
+      <details>
+        <summary>부부 중 한 명만 소득이 넘으면 둘 다 탈락하나요?</summary>
+        <p>부모님이나 결혼한 자녀를 등록할 때는 <b>부부 모두 소득요건</b>을 충족해야 하므로 한 사람이 넘으면 다른 사람도 함께 자격을 잃습니다. 아버지 국민연금이 2,000만원을 넘으면 소득이 없는 어머니도 함께 탈락합니다. 재산요건은 부부 합산이 아니라 <b>각자 본인 명의 재산</b>으로 봅니다. 다만 <b>배우자를 등록</b>하는 경우 등록 대상자가 곧 직장가입자 본인이어서 배우자의 연봉은 부부 소득요건에 영향을 주지 않습니다.</p>
+      </details>
+      <details>
+        <summary>사업자등록만 있고 소득이 없으면 안 되나요?</summary>
+        <p>사업자등록이 있고 사업소득이 <b>0원이면</b> 소득요건을 충족합니다. 문제는 사업소득이 조금이라도 잡힐 때입니다. 사업자등록이 있으면 500만원 예외를 받지 못하고 사업소득이 0원이어야 하므로 <b>100만원만 있어도 탈락</b>합니다. 프리랜서 사업소득이 연 500만원을 넘어도 소득 합계가 2,000만원에 못 미치더라도 탈락합니다.</p>
+      </details>
+      <details>
+        <summary>탈락하면 언제부터 보험료를 내나요?</summary>
+        <p>자격을 잃은 날의 다음 날 지역가입자가 되고, 보험료는 자격을 취득한 날이 속한 달의 <b>다음 달</b>부터 부과됩니다. 공단이 요건 미충족을 확인한 날의 다음 날 자격이 상실되므로 실제 탈락 통보는 <b>매년 11월</b>에 몰립니다. 11월에 전년도 소득과 그해 6월 1일 기준 재산이 새로 반영되기 때문입니다.</p>
+      </details>
+      <details>
+        <summary>지역가입자 보험료는 어떻게 계산하나요?</summary>
+        <p>2026년에는 <b>건강보험료 = 소득월액(연 소득 ÷ 12) × 7.19% + 재산 부과점수 × 211.5원</b>입니다. 근로·연금소득은 50%만, 사업·이자·배당·기타소득은 100% 반영하고 이자·배당 합계가 1,000만원 이하면 제외합니다. 재산은 과세표준과 전월세 평가액을 더해 1억원을 공제한 뒤 60등급 점수표로 환산합니다. 월 보험료는 20,160원에서 4,591,740원 사이이고, 장기요양보험료는 건강보험료의 13.14%입니다.</p>
+      </details>
+      <details>
+        <summary>소득이 없어도 보험료를 내나요?</summary>
+        <p>냅니다. 소득월액이 28만원 이하이면 소득분에 최저보험료 <b>20,160원</b>이 붙고, 재산이 있으면 재산분이 더해집니다. 2026년에는 재산 기본공제가 1억원이라 재산 과세표준과 전월세 평가액을 합해 1억원을 넘지 않으면 재산분이 0원입니다. 소득도 재산도 없으면 건강보험료 20,160원 + 장기요양보험료 2,640원, 합계 <b>22,800원</b>입니다.</p>
+      </details>
+      <details>
+        <summary>퇴직 후 지역가입자와 임의계속가입 중 어느 쪽이 유리한가요?</summary>
+        <p>임의계속가입은 퇴직 전 18개월 중 직장가입자 기간이 통산 1년 이상인 사람이 신청할 수 있고, 최근 12개월 평균 보수월액으로 계산한 보수월액보험료의 <b>50%</b>만 냅니다. 그래서 보통 재직 중 본인 부담분(3.595%)과 같은 수준입니다. 최대 <b>36개월</b> 유지되고 가족을 피부양자로 등재할 수도 있습니다. 지역보험료가 이보다 적으면 신청할 이유가 없으니 두 금액을 비교하세요.</p>
+      </details>
+      <details>
+        <summary>임의계속가입 신청 기한은 퇴직 후 2개월인가요?</summary>
+        <p>정확히는 <b>지역가입자가 된 뒤 처음 고지받은 지역보험료의 납부기한에서 2개월</b>이 지나기 전까지입니다. 퇴직 후 2개월이 아닙니다. 그래서 첫 지역보험료 고지서를 받고 금액을 확인한 뒤 비교해 신청할 수 있습니다. 신청 후 최초 보험료를 납부기한부터 2개월 안에 내지 않으면 자격이 소급 상실됩니다.</p>
+      </details>
+      <details>
+        <summary>자동차가 있으면 보험료가 더 나오나요?</summary>
+        <p>2024년 2월분부터 자동차에 대한 건강보험료 부과가 폐지됐습니다. 지금은 자동차 대수·배기량이 보험료에 영향을 주지 않습니다. 재산은 토지·건축물·주택·선박·항공기와 전월세만 봅니다.</p>
+      </details>
+      <details>
+        <summary>전월세에 살면 재산이 없는 건가요?</summary>
+        <p>보험료를 매길 때는 임차 주택의 보증금과 월세를 <b>(보증금 + 월세 × 40) × 30%</b>로 평가해 재산에 넣습니다. 보증금 1억원에 월세 50만원이면 3,600만원입니다. 다만 주택·건물을 소유한 경우에는 이 전월세 평가를 하지 않습니다. 계약 갱신으로 보증금·월세가 10% 넘게 오른 경우 그 차액을 빼는 특례도 있습니다.</p>
+      </details>
+      <details>
+        <summary>계산 결과와 고지서 금액이 다른 이유는?</summary>
+        <p>이 계산기는 세대 소득과 재산 과세표준, 전월세 평가만 반영합니다. 실제 고지액은 주택담보·전세자금대출 공제, 농어촌 22% 경감, 65세 이상 노인세대 경감, 장애인·국가유공자 경감, 한시적 감액, 소득 자료 반영 시점에 따라 달라집니다. 자격 판정과 부담 규모를 보는 데 쓰고, 확정 금액은 공단(1577-1000)이나 The건강보험 앱에서 확인하세요.</p>
+      </details>
+    </section>
+
+    <section class="panel privacy" id="sec-privacy">
+      <h2>개인정보</h2>
+      <p>입력값은 기기 안에서만 계산되며 서버로 전송되지 않습니다 · 익명 방문 통계(GA4)만 집계. 이름·주민등록번호·계좌번호는 받지 않으며, 공유 링크에는 조건 숫자만 담깁니다.</p>
+    </section>
+  </main>
+
+  <!-- 도구 링크 -->
+  <nav class="tool-links" aria-label="같은 곳에서 만든 도구">
+    <a class="tool-link" href="https://jkjh4214-art.github.io/yearend-card/">
+      <span class="tl-tag">연말정산</span>
+      <b>카드플랜</b>
+      <small>25% 문턱·12월 카드 배분</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/rent-plan/">
+      <span class="tl-tag">월세</span>
+      <b>월세플랜</b>
+      <small>월세 세액공제 vs 현금영수증</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/leaveplan/">
+      <span class="tl-tag">육아휴직</span>
+      <b>리브플랜</b>
+      <small>육아휴직 급여·6+6 계산</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/kidsbenefit/">
+      <span class="tl-tag">아이 지원금</span>
+      <b>아이플랜</b>
+      <small>0~8세 지원금 타임라인</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/parking-compare/">
+      <span class="tl-tag">금리</span>
+      <b>금리플랜</b>
+      <small>파킹통장·예적금 세후 비교</small>
+    </a>
+    <a class="tool-link" href="./" aria-current="page">
+      <span class="tl-tag">건강보험</span>
+      <b>건보플랜</b>
+      <small>피부양자 탈락·지역가입자 보험료</small>
+    </a>
+  </nav>
+
+  <footer>
+    <p><a href="https://jkjh4214-art.github.io/">도구 모음</a> · <a href="https://jkjh4214-art.github.io/yearend-card/">카드플랜</a> · <a href="https://jkjh4214-art.github.io/rent-plan/">월세플랜</a> · <a href="https://jkjh4214-art.github.io/leaveplan/">리브플랜</a> · <a href="https://jkjh4214-art.github.io/kidsbenefit/">아이플랜</a> · <a href="https://jkjh4214-art.github.io/parking-compare/">금리플랜</a> · <a href="./">건보플랜</a> · <a href="https://jkjh4214-art.github.io/privacy-ledger/">내 폰만 가계부</a></p>
+    <p class="fine">건보플랜은 정보 제공용 계산기입니다. 2026년 국민건강보험법·시행령(별표 4)·시행규칙(별표 1·1의2), 보건복지부 고시 제2025-221호·제2025-222호, 노인장기요양보험법 시행령 제4조와 국민건강보험공단 안내(2026-12-14 확인)를 기준으로 하며 법적 효력이 없습니다. 실제 자격과 고지액은 국민건강보험공단(1577-1000)에서 확인하세요. © 2026 HealthPlan</p>
+  </footer>
+</div>
+
+<script src="engine.js?v=20261214a"></script>
+<script src="app.js?v=20261214a"></script>
+</body>
+</html>

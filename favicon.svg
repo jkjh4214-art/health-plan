@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="건보플랜">
+  <rect width="64" height="64" rx="16" fill="#14607a"/>
+  <path d="M32 13 C24 18 19 21 18 30 C17 40 22 48 32 51 C42 48 47 40 46 30 C45 21 40 18 32 13 Z" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M32 24 V40 M24 32 H40" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
