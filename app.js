@@ -48,6 +48,14 @@
   function show(id, on) { var el = $(id); if (el) el.classList[on ? 'remove' : 'add']('hidden'); }
   function won(n) { return E.fmtWon(n); }
   function man(n) { return E.fmtMan(n); }
+  function bigWon(n) {
+    var v = Number(n) || 0;
+    if (v >= 100000000) {
+      var eok = Math.round(v / 10000000) / 10;
+      return String(eok).replace(/\.0$/, '') + '억원';
+    }
+    return man(v);
+  }
   function val(id) { var el = $(id); return el ? el.value : ''; }
   function checked(id) { var el = $(id); return !!(el && el.checked); }
 
@@ -253,11 +261,11 @@
     /* 보험료 내역 */
     var prop = local.property;
     var rows = [];
-    rows.push(['소득월액 (연 소득 ÷ 12)', won(local.incomeMonthly), '']);
+    rows.push(['소득월액 (연 소득 ÷ 12)', man(local.incomeMonthly), '']);
     rows.push(['소득분 보험료', won(local.incomePremium),
       local.minIncomeApplied ? '최저보험료' : '소득월액 × 7.19%']);
-    rows.push(['재산 합계 (과세표준 + 전월세 평가)', won(prop.gross), '']);
-    rows.push(['기본공제 1억원', '− ' + won(Math.min(prop.gross, prop.deduction)), '']);
+    rows.push(['재산 합계 (과세표준 + 전월세 평가)', bigWon(prop.gross), '']);
+    rows.push(['기본공제 1억원', '− ' + bigWon(Math.min(prop.gross, prop.deduction)), '']);
     rows.push(['재산 등급·점수', prop.score + '점', prop.grade ? prop.grade + '등급' : '재산분 없음']);
     rows.push(['재산분 보험료', won(prop.premium), '점수 × 211.5원']);
     rows.push(['건강보험료', won(local.health), '10원 미만 절사' + (local.cappedMax ? ' · 상한 적용' : '')]);

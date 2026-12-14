@@ -275,7 +275,7 @@ input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-v
 .sub-block .toggle { background: var(--card); }
 
 details.calc-basis { margin-top: 16px; }
-details.calc-basis summary { cursor: pointer; font-weight: 700; font-size: .9rem; color: var(--ink-soft); }
+details.calc-basis summary { cursor: pointer; font-weight: 700; font-size: .9rem; color: var(--ink-soft); list-style: none; display: block; }
 details.calc-basis summary::-webkit-details-marker { display: none; }
 details.calc-basis summary::after { content: " ▾"; color: var(--muted); }
 details.calc-basis[open] summary::after { content: " ▴"; }
